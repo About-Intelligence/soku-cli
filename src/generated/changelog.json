@@ -17,15 +17,52 @@
           "after": 361,
           "added": 0,
           "removed": 0,
-          "changed": 1
+          "changed": 7
         },
         "added": [],
         "removed": [],
         "changed": [
           {
+            "id": "ads/create_ad_group",
+            "fields": [
+              "input_params"
+            ]
+          },
+          {
             "id": "ads/create_campaign",
             "fields": [
               "input_params"
+            ]
+          },
+          {
+            "id": "ads/create_custom_audience",
+            "fields": [
+              "input_params"
+            ]
+          },
+          {
+            "id": "ads/describe_board",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_account_pages",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/update_ad_group",
+            "fields": [
+              "input_params"
+            ]
+          },
+          {
+            "id": "gsc/query_search_analytics",
+            "fields": [
+              "input_params",
+              "long_description"
             ]
           }
         ]
