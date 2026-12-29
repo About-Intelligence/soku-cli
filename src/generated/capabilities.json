@@ -18586,20 +18586,6 @@
           ]
         },
         {
-          "name": "custom_anchor_video_list",
-          "type": "list",
-          "required": false,
-          "description": "TikTok only: Updated custom anchor video objects.",
-          "example": [
-            {
-              "item_id": "item-1"
-            }
-          ],
-          "platform": [
-            "tiktok"
-          ]
-        },
-        {
           "name": "item_group_ids",
           "type": "list",
           "required": false,
@@ -18668,7 +18654,77 @@
           ]
         }
       ],
-      "long_description": "Supported platforms: tiktok. For TikTok, use platform=tiktok and the parameters tagged for TikTok. Provider-specific guidance below is conditional and does not narrow the supported-platform list.\n\nPrimary use:\nUpdate a TikTok Shop GMV Max campaign.\n\nUse when:\nChanging settings on an existing GMV Max campaign.\n\nDo not use when:\nYou only need eligibility checks or reporting.\n\nWorkflow:\n1. Resolve the TikTok advertiser grant.\n2. Submit the mutation through the review queue.\n3. Re-read the resource or report after execution.\n\nOutput semantics:\nReturns the TikTok Marketing API response without fabricating Meta-equivalent fields.\n\nSide effects:\nMutates a live GMV Max campaign; changes apply on TikTok immediately. Requires shop_exclusivity_acknowledged.\n\nIdempotency: this review-gated action accepts a reserved optional payload field `client_request_id` (string, <=128 chars; a dispatcher control field, deliberately not listed in input_params). Recommended for create-style writes. After a lost or unknown submission outcome, retry with the SAME key so the server replays the original submission instead of creating a duplicate; use a NEW key for a genuinely new operation. The provider operation id a ChatGPT Ads create runs under is bound by the server when the approved write executes; never put `client_request_id` inside `platform_extras`.\n\nReview summary contract:\n- Read the target object back in this turn and quote its current name AND literal id in the review summary, e.g. \"Rename campaign 'Summer Sale' (campaign_id 120210000000001)\". A summary that omits a literal hierarchy id (campaign_id / adset_id / ad_group_id / ad_id) present in the payload is rejected at submit with invalid_ads_payload; $op-N references are exempt.\n- Do not tell the user the change is done or will take effect until the review result reports success and the read-back matches the approved intent.\n- A budget increase must cite pacing (spend so far / daily budget / remaining window). When recent full days spent well under the daily budget, say budget is not the constraint instead of proposing more.",
+      "long_description": "Supported platforms: tiktok. For TikTok, use platform=tiktok and the parameters tagged for TikTok. Provider-specific guidance below is conditional and does not narrow the supported-platform list.\n\nPrimary use:\nUpdate a TikTok Shop GMV Max campaign.\n\nUse when:\nChanging settings on an existing GMV Max campaign.\n\nDo not use when:\nYou only want to pause, resume, or delete delivery — use update_gmv_max_campaign_status.\n\nWorkflow:\n1. Resolve the TikTok advertiser grant.\n2. Submit the mutation through the review queue.\n3. Re-read the resource or report after execution.\n\nOutput semantics:\nReturns the TikTok Marketing API response without fabricating Meta-equivalent fields.\n\nSide effects:\nMutates a live GMV Max campaign; changes apply on TikTok immediately. Requires shop_exclusivity_acknowledged.\n\nIdempotency: this review-gated action accepts a reserved optional payload field `client_request_id` (string, <=128 chars; a dispatcher control field, deliberately not listed in input_params). Recommended for create-style writes. After a lost or unknown submission outcome, retry with the SAME key so the server replays the original submission instead of creating a duplicate; use a NEW key for a genuinely new operation. The provider operation id a ChatGPT Ads create runs under is bound by the server when the approved write executes; never put `client_request_id` inside `platform_extras`.\n\nReview summary contract:\n- Read the target object back in this turn and quote its current name AND literal id in the review summary, e.g. \"Rename campaign 'Summer Sale' (campaign_id 120210000000001)\". A summary that omits a literal hierarchy id (campaign_id / adset_id / ad_group_id / ad_id) present in the payload is rejected at submit with invalid_ads_payload; $op-N references are exempt.\n- Do not tell the user the change is done or will take effect until the review result reports success and the read-back matches the approved intent.\n- A budget increase must cite pacing (spend so far / daily budget / remaining window). When recent full days spent well under the daily budget, say budget is not the constraint instead of proposing more.",
+      "output_shape": "{\"success\":true,\"raw\":{}}\nTikTok output: read top-level resource_id for a normalized resource id when present; raw preserves the provider-native TikTok response. When the preceding shape describes another provider, ignore its Meta/Google-only fields."
+    },
+    {
+      "id": "action:ads/update_gmv_max_campaign_status",
+      "namespace": "ads",
+      "action": "update_gmv_max_campaign_status",
+      "description": "Update TikTok Shop GMV Max campaign delivery status.",
+      "mode": "risk",
+      "platforms": [
+        "tiktok"
+      ],
+      "requires_review": true,
+      "freshness_kind": "synced",
+      "see_also": [],
+      "input_params": [
+        {
+          "name": "platform",
+          "type": "string",
+          "required": true,
+          "description": "Supported platforms: tiktok.",
+          "example": "tiktok",
+          "enum": [
+            "tiktok"
+          ],
+          "source": "constant"
+        },
+        {
+          "name": "account_id",
+          "type": "string",
+          "required": true,
+          "description": "Resolved TikTok advertiser id.",
+          "example": "123456789"
+        },
+        {
+          "name": "campaign_id",
+          "type": "string",
+          "required": true,
+          "description": "TikTok campaign id.",
+          "example": "value",
+          "platform": [
+            "tiktok"
+          ]
+        },
+        {
+          "name": "operation_status",
+          "type": "string",
+          "required": true,
+          "description": "TikTok only: GMV Max delivery operation.",
+          "example": "DISABLE",
+          "enum": [
+            "ENABLE",
+            "DISABLE",
+            "DELETE"
+          ],
+          "platform": [
+            "tiktok"
+          ]
+        },
+        {
+          "name": "shop_exclusivity_acknowledged",
+          "type": "boolean",
+          "required": true,
+          "description": "Explicit acknowledgement required before this side effect.",
+          "example": true,
+          "platform": [
+            "tiktok"
+          ]
+        }
+      ],
+      "long_description": "Supported platforms: tiktok. For TikTok, use platform=tiktok and the parameters tagged for TikTok. Provider-specific guidance below is conditional and does not narrow the supported-platform list.\n\nPrimary use:\nUpdate TikTok Shop GMV Max campaign delivery status.\n\nUse when:\nEnabling, pausing, or deleting one GMV Max campaign via TikTok's dedicated single-campaign status endpoint.\n\nDo not use when:\nYou want budget / setting edits — use update_gmv_max_campaign.\n\nWorkflow:\n1. Resolve the TikTok advertiser grant.\n2. Submit the mutation through the review queue.\n3. Re-read the resource or report after execution.\n\nOutput semantics:\nReturns the TikTok Marketing API response without fabricating Meta-equivalent fields.\n\nSide effects:\nChanges live delivery status (starts / stops spend) on TikTok. Requires shop_exclusivity_acknowledged.\n\nIdempotency: this review-gated action accepts a reserved optional payload field `client_request_id` (string, <=128 chars; a dispatcher control field, deliberately not listed in input_params). Recommended for create-style writes. After a lost or unknown submission outcome, retry with the SAME key so the server replays the original submission instead of creating a duplicate; use a NEW key for a genuinely new operation. The provider operation id a ChatGPT Ads create runs under is bound by the server when the approved write executes; never put `client_request_id` inside `platform_extras`.\n\nReview summary contract:\n- Read the target object back in this turn and quote its current name AND literal id in the review summary, e.g. \"Rename campaign 'Summer Sale' (campaign_id 120210000000001)\". A summary that omits a literal hierarchy id (campaign_id / adset_id / ad_group_id / ad_id) present in the payload is rejected at submit with invalid_ads_payload; $op-N references are exempt.\n- Do not tell the user the change is done or will take effect until the review result reports success and the read-back matches the approved intent.",
       "output_shape": "{\"success\":true,\"raw\":{}}\nTikTok output: read top-level resource_id for a normalized resource id when present; raw preserves the provider-native TikTok response. When the preceding shape describes another provider, ignore its Meta/Google-only fields."
     },
     {

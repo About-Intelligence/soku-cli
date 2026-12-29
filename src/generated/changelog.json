@@ -14,12 +14,18 @@
       "capabilities": {
         "counts": {
           "before": 361,
-          "after": 361,
-          "added": 0,
+          "after": 362,
+          "added": 1,
           "removed": 0,
-          "changed": 9
+          "changed": 10
         },
-        "added": [],
+        "added": [
+          {
+            "id": "ads/update_gmv_max_campaign_status",
+            "mode": "risk",
+            "description": "Update TikTok Shop GMV Max campaign delivery status."
+          }
+        ],
         "removed": [],
         "changed": [
           {
@@ -70,6 +76,13 @@
             "id": "ads/update_ad_group",
             "fields": [
               "input_params"
+            ]
+          },
+          {
+            "id": "ads/update_gmv_max_campaign",
+            "fields": [
+              "input_params",
+              "long_description"
             ]
           },
           {
