@@ -17,7 +17,7 @@
           "after": 362,
           "added": 1,
           "removed": 0,
-          "changed": 10
+          "changed": 110
         },
         "added": [
           {
@@ -29,6 +29,90 @@
         "removed": [],
         "changed": [
           {
+            "id": "ads/add_account_negative_keywords",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/add_ad_group_negative_keywords",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/add_audience_targeting",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/add_callouts",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/add_campaign_audience_targeting",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/add_campaign_negative_keywords",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/add_campaign_webpage_exclusion",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/add_keywords",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/add_sitelinks",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/add_structured_snippets",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/apply_ad_group_label",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/apply_campaign_label",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/apply_label",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/archive_lead_form",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
             "id": "ads/create_ad",
             "fields": [
               "input_params",
@@ -36,9 +120,28 @@
             ]
           },
           {
+            "id": "ads/create_ad_creative",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
             "id": "ads/create_ad_group",
             "fields": [
-              "input_params"
+              "input_params",
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/create_ad_label",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/create_ad_rule",
+            "fields": [
+              "long_description"
             ]
           },
           {
@@ -51,17 +154,97 @@
           {
             "id": "ads/create_campaign",
             "fields": [
-              "input_params"
+              "input_params",
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/create_conversion_action",
+            "fields": [
+              "long_description"
             ]
           },
           {
             "id": "ads/create_custom_audience",
             "fields": [
-              "input_params"
+              "input_params",
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/create_label",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/create_lead_form",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/create_lookalike_audience",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/create_pmax_campaign",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/create_product_catalog",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/create_product_feed",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/create_user_list",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/deploy_image_ads_batch",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/deploy_video_ads_batch",
+            "fields": [
+              "long_description"
             ]
           },
           {
             "id": "ads/describe_board",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/estimate_audience_size",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/generate_ad_preview",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_account_info",
             "fields": [
               "long_description"
             ]
@@ -73,9 +256,371 @@
             ]
           },
           {
+            "id": "ads/get_ad",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_ad_creative",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_ad_creatives",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_adset",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_campaign",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_change_history",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_connected_instagram_accounts",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_insights",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_leads",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_recommendations",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_tree_structure",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/get_video",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_ad_creatives",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_ad_labels",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_ad_rules",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_ads",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_adsets",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_campaigns",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_conversion_groups",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_countries",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_custom_audiences",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_customers",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_languages",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_lead_forms",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/list_saved_audiences",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/query_multi_dimension",
+            "fields": [
+              "freshness_kind",
+              "platforms"
+            ]
+          },
+          {
+            "id": "ads/remove_account_negative_keywords",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_ad",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_ad_creative",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_ad_group",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_ad_group_label",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_ad_group_negative_keywords",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_ad_rule",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_adset",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_audience_targeting",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_campaign",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_campaign_assets",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_campaign_audience_targeting",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_campaign_label",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_campaign_negative_keywords",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_conversion_action",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_custom_audience",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_keyword",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_label",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_product_catalog",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/remove_product_feed",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/search_geo_locations",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/search_interests",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/set_ad_schedule",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/set_bid_modifier",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/set_final_url_suffix",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/set_geo_targeting",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/set_language_targeting",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/set_network_settings",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/update_ad",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
             "id": "ads/update_ad_group",
             "fields": [
-              "input_params"
+              "input_params",
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/update_ad_rule",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/update_adset",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/update_campaign",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/update_conversion_action",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/update_custom_audience",
+            "fields": [
+              "long_description"
             ]
           },
           {
@@ -86,10 +631,72 @@
             ]
           },
           {
+            "id": "ads/update_keyword",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/update_product_catalog",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/update_product_feed",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/update_user_list",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/upload_image",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/upload_image_asset",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/upload_images",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
+            "id": "ads/upload_video",
+            "fields": [
+              "long_description"
+            ]
+          },
+          {
             "id": "gsc/query_search_analytics",
             "fields": [
               "input_params",
               "long_description"
+            ]
+          },
+          {
+            "id": "guardrails/clear_emergency_stop",
+            "fields": [
+              "long_description",
+              "output_shape"
+            ]
+          },
+          {
+            "id": "guardrails/list_rules",
+            "fields": [
+              "long_description",
+              "output_shape"
             ]
           }
         ]
